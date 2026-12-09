@@ -1,20 +1,20 @@
 {
-  "name": "codepy",
-  "package": "codepy",
-  "version": "1.0.0",
-  "title": "مكتبة codepy — مكتبة codepy للغة APL للغة APL",
-  "description": "مكتبة codepy للغة APL. كلمات عربية للغة APL تلف حزمة codepy.",
-  "entry": "codepy_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "codepy"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "codepy"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-codepy"
+ "name": "codepy",
+ "package": "codepy",
+ "version": "1.0.0",
+ "title": "مكتبة codepy للغة APL",
+ "description": "مكتبة codepy للغة APL. كلمات عربية للغة APL تلف حزمة codepy.",
+ "entry": "codepy_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "codepy"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "codepy"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-codepy"
 }
